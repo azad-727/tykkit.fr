@@ -1,0 +1,31 @@
+# =========================
+# Backend (Java / Spring Boot)
+# =========================
+target/
+*.jar
+*.war
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Frontend (React)
+# =========================
+node_modules/
+build/
+dist/
+.pnp.*
+
+# =========================
+# Security & Environment Secrets
+# =========================
+.env
+.env.local
+application-secret.properties
+application-secret.yml
+
+# =========================
+# IDEs & OS Files
+# =========================
+.idea/
+.vscode/
+*.iml
+.DS_Store
